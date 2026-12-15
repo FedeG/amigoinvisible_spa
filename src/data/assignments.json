@@ -19,17 +19,17 @@
     ]
   },
   "assignments": {
-    "Anush": "Daniel",
-    "Daniel": "Ivonne",
-    "Ivonne": "Gustavo",
-    "Gustavo": "Anush",
-    "Rocio": "Graciela",
-    "Graciela": "Johanna",
-    "Johanna": "Lujan",
-    "Lujan": "Candela",
-    "Candela": "Federico",
-    "Federico": "Jorge",
-    "Jorge": "Mercedes",
-    "Mercedes": "Rocio"
+    "Daniel": "Anush",
+    "Anush": "Gustavo",
+    "Gustavo": "Ivonne",
+    "Ivonne": "Daniel",
+    "Rocio": "Federico",
+    "Federico": "Candela",
+    "Candela": "Graciela",
+    "Graciela": "Jorge",
+    "Jorge": "Lujan",
+    "Lujan": "Mercedes",
+    "Mercedes": "Johanna",
+    "Johanna": "Rocio"
   }
 }
