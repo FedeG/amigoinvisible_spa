@@ -1,0 +1,35 @@
+{
+  "title": "Amigo Invisible",
+  "participants": {
+    "Alvarez": [
+      "Anush",
+      "Ivonne",
+      "Daniel",
+      "Gustavo"
+    ],
+    "Gonzalez": [
+      "Graciela",
+      "Federico",
+      "Jorge",
+      "Candela",
+      "Lujan",
+      "Rocio",
+      "Johanna",
+      "Mercedes"
+    ]
+  },
+  "assignments": {
+    "Anush": "Daniel",
+    "Daniel": "Ivonne",
+    "Ivonne": "Gustavo",
+    "Gustavo": "Anush",
+    "Rocio": "Graciela",
+    "Graciela": "Johanna",
+    "Johanna": "Lujan",
+    "Lujan": "Candela",
+    "Candela": "Federico",
+    "Federico": "Jorge",
+    "Jorge": "Mercedes",
+    "Mercedes": "Rocio"
+  }
+}
